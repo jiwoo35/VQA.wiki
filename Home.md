@@ -8,5 +8,4 @@ References (참고사이트)
 > + https://towardsdatascience.com/deep-learning-and-visual-question-answering-c8c8093941bc
 
 - 관련 논문들
-> + VQA: Visual Question Answering
-> > https://www.cv-foundation.org/openaccess/content_iccv_2015/papers/Antol_VQA_Visual_Question_ICCV_2015_paper.pdf
+> + [VQA: Visual Question Answering](https://www.cv-foundation.org/openaccess/content_iccv_2015/papers/Antol_VQA_Visual_Question_ICCV_2015_paper.pdf)
